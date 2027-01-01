@@ -152,7 +152,7 @@
               2. Choose Creative Niche (Adapts Workspace Palette)
             </label>
 
-            <div class="niche-pills-wrap" role="radiogroup" aria-label="Creative Niche">
+            <div class="niche-pills-wrap" role="group" aria-label="Creative Niche">
 
               <button type="button" class="niche-pill active" data-niche="lifestyle" aria-pressed="true">
                 <span>Lifestyle &amp; Aesthetic</span>
@@ -212,13 +212,13 @@
           <div class="field-group">
             <div class="label-split">
               <label for="auth-password">Password *</label>
-              <button type="button" id="toggle-pw" class="link-action-btn">Show</button>
+              <button type="button" id="toggle-pw"aria-controls="auth-password auth-password-confirm" class="link-action-btn">Show</button>
             </div>
             <input type="password" id="auth-password" aria-describedby="err-password" placeholder="Enter your registered password" maxlength="128"
               required autocomplete="current-password" />
-            <div class="pw-meter-row" id="password-meter" aria-hidden="true" style="display:none;">
+            <div class="pw-meter-row" id="password-meter"  style="display:none;">
               <div class="pw-bar"><span id="pw-bar-fill"></span></div>
-              <span id="pw-strength-label" class="pw-label">Enter password</span>
+              <span id="pw-strength-label" role="status" class="pw-label">Enter password</span>
             </div>
             <span class="field-error" id="err-password"></span>
           </div>
@@ -231,7 +231,7 @@
           </div>
 
           <!-- Dynamic Authorization Scope Box -->
-          <div class="scope-preview-box" id="scope-preview-box">
+          <div class="scope-preview-box" id="scope-preview-box"aria-live="polite">
             <div class="scope-preview-title">
               Authorization Scope for <strong id="scope-role-name">Content Creator</strong>:
             </div>
