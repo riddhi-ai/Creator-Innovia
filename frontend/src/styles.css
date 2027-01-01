@@ -215,3 +215,28 @@ input[type=checkbox]{accent-color:var(--accent);width:18px;height:18px;cursor:po
   max-width: 100%;
   overflow-wrap: anywhere;
 }
+
+@media (max-width: 540px) {
+  .modal-backdrop {
+    padding: 10px;
+  }
+
+  .modal-card {
+    padding: 16px;
+    max-height: calc(100dvh - 20px);
+  }
+
+  .modal-actions {
+    flex-wrap: wrap;
+  }
+
+  .modal-actions button {
+    flex: 1 1 120px;
+  }
+
+  .toolbar-row .search-input,
+  .toolbar-row .filter-select {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+}
