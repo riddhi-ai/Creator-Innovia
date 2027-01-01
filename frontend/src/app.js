@@ -364,9 +364,9 @@
     } else {
       proofLabel.textContent = "Brand Website URL *";
       proofInput.placeholder = "https://glossier.com";
-      emailLabel.textContent = "Official Brand Email *";
-      emailMeta.textContent = "Company domain required";
-      emailInput.placeholder = "partners@glossier.com";
+      emailLabel.textContent = "Collaborator Email *";
+      emailMeta.textContent = "Personal or business email";
+      emailInput.placeholder = "partners@glossier.com/name@gmail.com";
     }
 
     document.getElementById("scope-role-name").textContent = ROLE_LABELS[validRole];
