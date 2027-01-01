@@ -414,14 +414,7 @@
     if (!emailRegex.test(emailVal)) {
       valid = setFieldError("auth-email", "err-email", "Enter a valid email address (e.g., name@domain.com).") && valid;
     } else {
-      const domain = emailVal.split("@")[1].toLowerCase();
-      if (authMode === "signup" && role === "collaborator" && FREE_DOMAINS.includes(domain)) {
-        valid = setFieldError(
-          "auth-email",
-          "err-email",
-          "Brand Collaborators must use an official company email, not @" + domain + "."
-        ) && valid;
-      } else {
+       {
         setFieldError("auth-email", "err-email", "");
       }
     }
