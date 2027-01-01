@@ -19,9 +19,19 @@
         },
         ...(body === undefined ? {} : {body: JSON.stringify(body)})
       });
-    } catch {
-      throw new Error("Cannot reach the backend. The hosted service may be waking up; please wait and retry. For local use, start the project launcher.");
-    } finally { clearTimeout(timeout); }
+    } catch (error) {
+  if (error.name === "AbortError") {
+    throw new Error("Request timed out. Please try again.");
+  }
+
+  if (!navigator.onLine) {
+    throw new Error("You are offline. Check your connection.");
+  }
+
+  throw new Error("Unable to connect. Please try again shortly.");
+} finally {
+  clearTimeout(timeout);
+}
     const data = await response.json().catch(() => ({}));
     if (!response.ok) {
       const message = Array.isArray(data.detail)
