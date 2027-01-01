@@ -542,7 +542,7 @@
       <p id="profile-email-description" class="profile-note"></p>
       <form id="verify-existing-email-form" class="modal-form">
         <div class="label-split"><label for="profile-email-code">Email verification code</label><button type="button" id="profile-send-code" class="secondary-btn">Send code</button></div>
-        <input id="profile-email-code" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required placeholder="6-digit code">
+        <input id="profile-email-code" aria-describedby="profile-email-status" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" required placeholder="6-digit code">
         <button type="submit" class="primary-btn">Verify my email</button>
       </form>
       <p id="profile-email-status" class="dialog-status" role="status" aria-live="polite"></p>
