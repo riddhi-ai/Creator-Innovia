@@ -450,7 +450,7 @@
 
           <div class="field-group">
             <label for="collab-due">Delivery Date</label>
-            <input type="date" id="collab-due" required />
+            <input type="date" id="collab-due" aria-describedby="err-collab-due" required />
             <span class="field-error" id="err-collab-due"></span>
           </div>
         </div>
@@ -482,7 +482,7 @@
       <form id="task-form" class="modal-form" novalidate>
         <div class="field-group">
           <label for="task-title-input">Task Title</label>
-          <input type="text" id="task-title-input" placeholder="e.g., Colour-grade evening sequence" required />
+          <input type="text" id="task-title-input" minlength="3" maxlength="200" placeholder="e.g., Colour-grade evening sequence" required />
           <span class="field-error" id="err-task-title"></span>
         </div>
 
